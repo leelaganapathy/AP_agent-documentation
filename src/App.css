@@ -1,0 +1,54 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-body {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+/* 1st = Sidebar (heading list) - konjam kammi */
+.app-body > *:nth-child(1) {
+  flex: 0 0 auto;
+  width: 162px;
+  min-width: 162px;
+  max-width: 162px;
+}
+
+/* 2nd = MainContent (description) - 650px enough */
+.app-body > *:nth-child(2) {
+  flex: 1 1 auto;
+  min-width: 650px;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+/* 3rd = CodePanel - 450px */
+.app-body > *:nth-child(3) {
+  flex: 0 0 450px;
+  min-width: 450px;
+  max-width: 450px;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+@media (max-width: 1024px) {
+  .app-body > *:nth-child(3) {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-body {
+    flex-direction: column;
+  }
+  .app-body > *:nth-child(1) {
+    width: auto;
+    min-width: 100%;
+    max-width: none;
+  }
+}

@@ -1,0 +1,92 @@
+.main-content {
+  padding: 20px 32px 40px;
+  max-width: none;
+  width: 100%;
+  min-width: 0;
+  line-height: 1.7;
+}
+
+.main-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+  color: var(--text-primary);
+}
+
+.main-subtitle {
+  color: var(--text-muted);
+  font-size: 0.8125rem;
+  margin-bottom: 10px;
+}
+
+.main-body {
+  color: var(--text-description);
+  font-size: 1rem;
+  line-height: 1.65;
+}
+
+.main-p {
+  margin-bottom: 16px;
+}
+
+.main-list {
+  margin: 16px 0 24px 20px;
+  font-size: 1rem;
+}
+
+.main-list li {
+  margin-bottom: 10px;
+}
+
+.main-list .op {
+  color: var(--accent-red);
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+.main-h2 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 28px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+.main-subsection {
+  margin-bottom: 24px;
+}
+
+.main-table-wrap {
+  overflow-x: auto;
+  margin: 16px 0;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.main-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.main-table th,
+.main-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.main-table th {
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.main-table tr:last-child td {
+  border-bottom: none;
+}
+
+.main-table td {
+  color: var(--text-description);
+}
